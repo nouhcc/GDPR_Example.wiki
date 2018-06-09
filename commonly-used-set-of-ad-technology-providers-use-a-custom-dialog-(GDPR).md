@@ -23,11 +23,13 @@ dependencies {
 
 ## 3. add this peace of code and change what you have to change 
 
-`private GDPRLib custom;`
+`
+private GDPRLib custom;
+`
 
 ## 4. in the onCreate() methode :
 
-		`
+`
                custom = new GDPRLib.Builder(this)
                         .addCallBack(this) callBack to determine what to do after the dialog has ended
                         .addLayoutInflater(getLayoutInflater()) // the layout that should be use for the dialog
@@ -131,7 +133,8 @@ public class ActivitySplash extends AppCompatActivity implements Consent_callbac
     <string name="eu_Text2_learn_more">" Policies for"</string>
     <string name="eu_Text3_learn_more">Terms and Policies of Providers</string>
 `
-9. you can change the default logo in the dialog : 
+9. you can change the default logo in the dialog :
+ 
 `
  custom = new GDPRLib.Builder(this)
                         .addCallBack(this) 
