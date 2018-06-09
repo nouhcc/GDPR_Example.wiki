@@ -55,12 +55,15 @@ public class ActivitySplash extends AppCompatActivity implements Consent_callbac
                         .build();
                 custom.checkConsentStatus(this);
         }
+`
+## add this : 
+`
  @Override
         public void OnDialogClose() {
                 startNextActivity();
         }
 `
-or  directly when initialisation GDRPLib : 
+## or  directly when initialisation GDRPLib : 
 ` 
             custom = new GDPRLib.Builder(this)
                         .addCallBack(new Consent_callback() {
@@ -81,13 +84,21 @@ or  directly when initialisation GDRPLib :
 `  
 // this colors are for your dialog
     <color name="lonodev_colorButton1">#ff5b1d</color>
+
     <color name="lonodev_colorTextButton1">#ffffff</color>
+
     <color name="lonodev_colorButton2">#644c43</color>
+
     <color name="lonodev_colorTextButton2">#ffffff</color>
+
     <color name="lonodev_colorHeader">#ff5b1d</color>
+
     <color name="lonodev_colorText1">#042f51</color>
+
     <color name="lonodev_colorText2">#0489f5</color>
+
     <color name="lonodev_colorText3">#e9181c</color>
+
     <color name="lonodev_colorText4">#0078d9</color>
 `
 
