@@ -21,7 +21,7 @@ dependencies {
 `
 
 
-## 3. add this peace of code and change what you have to change 
+## 3. add this piece of code and change what you have to change 
 
 `
 
@@ -41,7 +41,7 @@ private GDPRLib custom;
                 custom.checkConsentStatus(this);
 `
 				
-## 5. for the callback you must either implements  your classe with Consent_callback and then use OnDialogClose() method 
+## 5. for the callback you must either implement  your class with Consent_callback and then use OnDialogClose() method 
 
 `
 
@@ -116,7 +116,7 @@ public class ActivitySplash extends AppCompatActivity implements Consent_callbac
 
 `
 
-## 7. modifie the style of the button in your styles.xml : 
+## 7. You can modify the style of the button in your styles.xml : 
 
 `
 
@@ -131,7 +131,7 @@ public class ActivitySplash extends AppCompatActivity implements Consent_callbac
     </style>
 
 `
-## 8. you can change the txt or add a new translated ( the dialog is translated by default to only 3 language Fr - Ar - En) by adding in your strings.xml : 
+## 8. you can change the text or add a new translated ( the dialog is translated by default to only 3 languages Fr,Ar,Uk) by adding in your strings.xml : 
 
 `
 
