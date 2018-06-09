@@ -1,8 +1,10 @@
-# GDPR_Example
+# GDPR Implementation
 Project Android for GDPR, implement The GDPR Admob dialog to ask EU users if they want to give their data to show relevant ads, (two choices are possible). 
 Yes, let Admob pick data to show the best and interesting ads for users.   
 No, show no relevant ads (low CPC & CPM).
 Notice : This is a custom GDPR with all ADmob providers not only 12.
+
+![](https://termsfeed.com/blog/wp-content/uploads/2017/06/privacy-policy-admob.jpg)
 
 
 
