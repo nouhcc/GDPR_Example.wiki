@@ -154,7 +154,6 @@ public class ActivitySplash extends AppCompatActivity implements Consent_callbac
 9. you can change the default logo in the dialog :
  
 `
-
  custom = new GDPRLib.Builder(this)
                         .addCallBack(this) 
                         .addLayoutInflater(getLayoutInflater())
