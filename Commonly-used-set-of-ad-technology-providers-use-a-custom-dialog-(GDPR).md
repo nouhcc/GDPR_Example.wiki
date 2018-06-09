@@ -168,3 +168,6 @@ public class ActivitySplash extends AppCompatActivity implements Consent_callbac
                         .build();
 
 `
+##SCREENSHOTS
+
+![](https://lh3.googleusercontent.com/piGBePN454Vp5awWYH0pyWRp0aeha2h4SeFyPxcBiS2SW7NKBc8Hw0NWbuwN9yhbKgJ03JXAEMz-mnmrEU2ZE2eVATsb75LeIpgF_Q=w1616-h960-rw-no)
